@@ -39,3 +39,6 @@ Once the CLI starts, try the following prompt to clone the Scaler Academy websit
 > "Clone the Scaler Academy website. Create a folder named `scaler_clone` and inside it, create `index.html` containing the HTML, CSS, and JS. It should have a Header, Hero Section, and Footer that visually resemble scaler.com."
 
 The agent will begin its reasoning loop, displaying `[THINK]`, `[TOOL]`, and `[OBSERVE]` steps in the terminal. When it completes, it will output a final message and automatically open the generated webpage in your browser.
+
+### Demo Video YouTube Link
+https://youtu.be/sYFLoFAs1eE
